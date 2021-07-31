@@ -2,6 +2,6 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**GameScoreService** |    |                       
-|Petteri Valli|         |                 
-|Mirva Luukkainen|         |                
+|1. Petteri Valli|         |                 
+|2. Mirva Luukkainen|         |                
 |Evaluation mode |      |                   
