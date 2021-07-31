@@ -154,7 +154,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 This API is used to submit player highscores for games. The service contains lists of games and players. Each game also contain a list of its levels and the levels contain a list of scores made by players. Players can add and edit games and levels, and amount of them isn't restricted. Players can submit, edit, and delete their own scores. Only one score per player per level is allowed. A player has a profile, that contains player name and password. All scores by a player can also be listed.
 
-
+![](https://github.com/petvalli/GameScoreService/blob/4d57107867d4caaf784bbb03b901ef56824e90d1/uploads/gss-chart.png)
 
 </bloquote>
 
