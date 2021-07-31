@@ -1,7 +1,9 @@
-|**Programmable Web Project** <br/>   *Summer 2021*||
+|**Programmable Web Project** <br/>   *Spring 2021*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**GameScoreService** |    |                       
-|1. Petteri Valli|         |                 
-|2. Mirva Luukkainen|         |                
+|**Project title** |    |                       
+|Author 1 name|         |                 
+|Author 2 name|         |                
+|Author 3 name|         |                   
+|Author 4 name|         |                               
 |Evaluation mode |      |                   
