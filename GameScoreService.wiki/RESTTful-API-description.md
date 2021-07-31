@@ -94,11 +94,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 :pencil2:
 <bloquote>
 
-The GameScoreService (GSS) API can be used to store player scores from different games into an online collection. The API can be used in two ways: Games can support the API directly or users can submit their own scores manually. Manual submitting is useful for games that don't have any kind of online highscore table in them, but you still would like to store and compare scores with others. This is useful with vintage games, for instance. A server can also be set up for gaming events to gather scores in competitions.
+The GameScoreService (GSS) API can be used to store player scores from different games into an online collection. The API can be used in two ways: Games can support the API directly or users can submit their own scores manually with dedicated clients. Manual submitting is useful for games that don't have any kind of online highscore table in them, but you still would like to store and compare scores with others. This is useful with vintage games, for instance. A server can also be set up for gaming events to gather scores in competitions.
 
 Each Game contains one or more Levels and Scores are grouped under them. A Level is a section in a Game, that gets an individual Score. For example, in racing games you have tracks that have their individual times, in puzzle games you might have separate boards, in platformers stages or worlds, and so on. All these can be added as Levels in the API.
 
-Scores can be submitted by registered users, but manual submitting can be disabled for Games that submit Scores themselves to avoid misuse of the API. Each Level in each Game can contain only one, the highest, Score per Player. Games, Score lists, and Scores by Players are accessible for everyone.
+Scores can be submitted by registered players. Each Level in each Game can contain only one, the highest, Score per Player. Games, Score lists, and Scores by Players are accessible for everyone.
 
 </bloquote>
 
@@ -149,7 +149,12 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2:
+<bloquote>
+
+This API is used to submit player highscores for games. The service contains lists of games and players. Each game also contain a list of its levels and the levels contain a list of scores made by players. Players can add and edit games and levels, and amount of them isn't restricted. Players can submit, edit, and delete their own scores. A player has a profile, that contains player name and password. All scores by players can also be listed.
+
+</bloquote>
 
 
 
@@ -202,9 +207,11 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 </summary>
 
 <bloquote>
+
 Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
 
 The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
+
 </bloquote>
 
 </details>
@@ -253,8 +260,6 @@ Examples of games using this API can be found from [here](https://globalstats.io
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Planning|1|4h| 
-|Planning|2|4h| 
-|Report|1|1h| 
-|Report|2|1h| 
+|Planning, report writing|1|6h| 
+|Planning, report drawing|2|6h| 
 |||| 
