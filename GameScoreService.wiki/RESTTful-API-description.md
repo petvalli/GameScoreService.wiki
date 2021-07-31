@@ -223,15 +223,28 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+<bloquote>
+globalstats.io provides an API to manage game highscore lists, or game "leaderboards" as they are called sometimes. It offers player based statistics that include a score from a game and achievements that the player has gained. There are also statistics linking options that allow players to track and share their profile's progress.
+
+To create a new statistic (score) for a player, a POST request must be sent to the server. A unique ID is created for the player and score is added to the database. The ID and other information is returned in the response and the ID can be used to update the score later with a PUT request. Statistic values must be sent as numbers (floats or integers) and there are definitions in which format the number is if it represents a time or currency value. Values for statistics can also be updated incrementally and in some other ways with prefixes.
+
+Existing statistics can be viewed for a single player or for a pre-defined range of players by sending a GET request to the server. Top positions of the leaderboard can also be fetched with a GET request.
+
+All available achievements for the game can be listed, and they can be marked as accomplished automatically or manually.
+
+API seems to obey REST principles, but it doesn't offer hypermedia controls.
+
+Examples of games using this API can be found from [here](https://globalstats.io/browse).
+</bloquote>
 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Planning|1|4h| 
+|Planning|2|4h| 
+|Report|1|1h| 
+|Report|2|1h| 
 |||| 
