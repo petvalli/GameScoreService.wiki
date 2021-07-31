@@ -197,9 +197,16 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+<bloquote>
 
+Clients that could use the API:
 
+* A game that stores its highscore table with the API. The game creates a game item and desired levels into a server, and submits scores by using player's credentials. The game can also fetch the whole score lists from the API to be shown in the game.
+* A score submitter application for manual submitting. Players can use the application to update their scores at the server for games that don't have an online score support. The application could also display games, scores, and ranking of the submitted score.
+* A web page that can be used to browse the games and scores, and used to submit scores too.
+
+</bloquote>
 
 ## Related work
 ---
@@ -244,6 +251,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2:
 <bloquote>
+
 globalstats.io provides an API to manage game highscore lists, or game "leaderboards" as they are called sometimes. It offers player based statistics that include a score from a game and achievements that the player has gained. There are also statistics linking options that allow players to track and share their profile's progress.
 
 To create a new statistic (score) for a player, a POST request must be sent to the server. A unique ID is created for the player and score is added to the database. The ID and other information is returned in the response and the ID can be used to update the score later with a PUT request. Statistic values must be sent as numbers (floats or integers) and there are definitions in which format the number is if it represents a time or currency value. Values for statistics can also be updated incrementally and in some other ways with prefixes.
@@ -262,6 +270,6 @@ Examples of games using this API can be found from [here](https://globalstats.io
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Planning, report writing|1|6h| 
+|Planning, report writing|1|7h| 
 |Planning, report drawing|2|6h| 
 |||| 
