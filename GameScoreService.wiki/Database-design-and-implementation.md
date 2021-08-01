@@ -113,12 +113,46 @@ Player:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|Positive value|Player ID|Unique|PK| 
-|name|String(64)|Alphanumeric, spaces|Player name|Not nullable|| 
+|id|Integer|Positive value|Player's ID|Unique|PK| 
+|name|String(64)|Alphanumeric, spaces|Player's name|Not nullable|| 
 |unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Player's unique name|Unique, not nullable||
 |password|String(32)|MD5 hash|Player's password|Not nullable|| 
 
+
+Game:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Positive value|Game's ID|Unique|PK| 
+|name|String(64)|Alphanumeric, spaces|Game's name|Not nullable|| 
+|unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Game's unique name|Unique, not nullable||
+|publisher|String(64)||Game's publisher|Nullable|| 
+|genre|String(64)||Game's genre|Nullable|| 
+
+Level:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Positive value|Level's ID|Unique|PK| 
+|name|String(64)|Alphanumeric, spaces|Level's name|Not nullable|| 
+|unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Level's unique name|Unique, not nullable||
+|order|String(10)|"descending" or "ascending"|In which order scores are listed, descending order is the default|Nullable|| 
+
+Score:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Positive value|Score's ID|Unique|PK| 
+|value|Integer||Score's value|Not nullable|| 
+|type|String(8)|"number" or "time"|Score's type, time in milliseconds|Not nullable||
+|date|DateTime|Format: yyyy-mm-dd hh:mm:ss|Submit time of the score|Not nullable|| 
+|game_id|String(64)||Game's unique name||FK -> Game.unique_name|
+|level_id|String(64)||Level's unique name||FK -> Level.unique_name|
+|player_id|String(64)||Player's unique name||FK -> Player.unique_name|
+
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
 
 ## Database implementation
 ---
@@ -253,8 +287,8 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Planning, writing|1|2h| 
+|Planning, writing|2|2h| 
 |||| 
 |||| 
 |||| 
