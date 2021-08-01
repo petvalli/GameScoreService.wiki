@@ -109,12 +109,14 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Player:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|Integer|Positive value|Player ID|Unique|PK| 
+|name|String(64)|Alphanumeric, spaces|Player name|Not nullable|| 
+|unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Player's unique name|Unique, not nullable||
+|password|String(32)|MD5 hash|Player's password|Not nullable|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
