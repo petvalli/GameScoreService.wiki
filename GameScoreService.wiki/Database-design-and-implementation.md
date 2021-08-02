@@ -148,7 +148,7 @@ Score:
 |type|String(8)|"number" or "time"|Score's type, time in milliseconds|Not nullable||
 |date|DateTime|Format: yyyy-mm-dd hh:mm:ss|Submit time of the score|Not nullable|| 
 |game_id|Integer|Positive value|Game's ID||FK -> Game.id|
-|level_id|Integer|Positive value|Level's ID|Unique|FK -> Level.id|
+|level_id|Integer|Positive value|Level's ID||FK -> Level.id|
 |player_id|Integer|Positive value|Player's ID||FK -> Player.id|
 
 
