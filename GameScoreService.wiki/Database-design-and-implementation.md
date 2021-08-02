@@ -137,6 +137,7 @@ Level:
 |name|String(64)|Alphanumeric, spaces|Level's name|Not nullable|| 
 |unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Level's unique name|Unique, not nullable||
 |order|String(10)|"descending" or "ascending"|In which order scores are listed, descending order is the default|Nullable|| 
+|game_id|Integer|Positive value|Game's ID||FK -> Game.id|
 
 Score:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -146,9 +147,9 @@ Score:
 |value|Integer||Score's value|Not nullable|| 
 |type|String(8)|"number" or "time"|Score's type, time in milliseconds|Not nullable||
 |date|DateTime|Format: yyyy-mm-dd hh:mm:ss|Submit time of the score|Not nullable|| 
-|game_id|String(64)||Game's unique name||FK -> Game.unique_name|
-|level_id|String(64)||Level's unique name||FK -> Level.unique_name|
-|player_id|String(64)||Player's unique name||FK -> Player.unique_name|
+|game_id|Integer|Positive value|Game's ID||FK -> Game.id|
+|level_id|Integer|Positive value|Level's ID|Unique|FK -> Level.id|
+|player_id|Integer|Positive value|Player's ID||FK -> Player.id|
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
