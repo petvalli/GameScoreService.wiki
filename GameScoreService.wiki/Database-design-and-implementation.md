@@ -107,9 +107,12 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2:
 
-Player:
+**Player:**
+
+The Player model represents a human user, who submits own game scores to the API. The unique_name attribute ensures that user is identified correctly no matter how he enters his name in a client.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -119,37 +122,45 @@ Player:
 |password|String(32)|MD5 hash|Player's password|Not nullable|| 
 
 
-Game:
+**Game:**
+
+A model for an independent game title with some basic information.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive value|Game's ID|Unique|PK| 
-|name|String(64)|Alphanumeric, spaces|Game's name|Not nullable|| 
-|unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Game's unique name|Unique, not nullable||
+|name|String(64)|Alphanumeric, spaces|Game's name|Unique, not nullable|| 
 |publisher|String(64)||Game's publisher|Nullable|| 
 |genre|String(64)||Game's genre|Nullable|| 
 
-Level:
+
+**Level:**
+
+This model represents a level (subgame) for a game. UniqueConstraint is defined by "name" and "game_id" attributes.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive value|Level's ID|Unique|PK| 
 |name|String(64)|Alphanumeric, spaces|Level's name|Not nullable|| 
-|unique_name|String(64)|Alphanumeric, lowercase, spaces to underscores|Level's unique name|Unique, not nullable||
-|order|String(10)|"descending" or "ascending"|In which order scores are listed, descending order is the default|Nullable|| 
-|game_id|Integer|Positive value|Game's ID||FK -> Game.id|
+|order|String(10)|"descending" or "ascending"|In which order scores are listed.|Not nullable, default="descending"|| 
+|game_id|Integer|Positive value|Game's ID|Not nullable|FK -> game.id|
 
-Score:
+
+**Score:**
+
+A model for actual scores. Players can submit only one score per game level, so UniqueConstraint is set to "level_id" and "player_id".
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive value|Score's ID|Unique|PK| 
 |value|Integer||Score's value|Not nullable|| 
-|type|String(8)|"number" or "time"|Score's type, time in milliseconds|Not nullable||
-|date|DateTime|Format: yyyy-mm-dd hh:mm:ss|Submit time of the score|Not nullable|| 
-|game_id|Integer|Positive value|Game's ID||FK -> Game.id|
-|level_id|Integer|Positive value|Level's ID||FK -> Level.id|
-|player_id|Integer|Positive value|Player's ID||FK -> Player.id|
+|type|String(8)|"number" or "time"|Score's type, "time" means value is in milliseconds|Not nullable, default="number"||
+|date|String(19)|Format: yyyy-mm-dd hh:mm:ss|Submit time of the score|Not nullable|| 
+|level_id|Integer|Positive value|Level's ID|Not nullable|FK -> Level.id|
+|player_id|Integer|Positive value|Player's ID|Not nullable|FK -> Player.id|
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
