@@ -300,8 +300,8 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Planning, writing|1|2h| 
-|Planning, writing|2|2h| 
+|Planning, writing, models|1|5h| 
+|Planning, writing, models, drawing|2|4h| 
 |||| 
 |||| 
 |||| 
