@@ -163,8 +163,9 @@ A model for actual scores. Players can submit only one score per game level, so 
 |player_id|Integer|Positive value|Player's ID|Not nullable|FK -> Player.id|
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2:
 
+![Models diagram](https://github.com/petvalli/GameScoreService/blob/579c2789ea93c3749136f50df183efb2a12e08da/uploads/gss-models.png)
 
 ## Database implementation
 ---
