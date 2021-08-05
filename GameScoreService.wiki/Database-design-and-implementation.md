@@ -165,7 +165,7 @@ A model for actual scores. Players can submit only one score per game level, so 
 
 :pencil2:
 
-![Models diagram](https://github.com/petvalli/GameScoreService/blob/579c2789ea93c3749136f50df183efb2a12e08da/uploads/gss-models.png)
+![Models diagram](https://github.com/petvalli/GameScoreService/blob/3772206695f79a0ba7b4b26bfd4099aa510ff3eb/uploads/gss-models.png)
 
 ## Database implementation
 ---
