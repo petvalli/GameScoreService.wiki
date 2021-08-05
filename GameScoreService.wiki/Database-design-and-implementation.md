@@ -144,6 +144,7 @@ This model represents a level (subgame) for a game. UniqueConstraint is defined 
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive value|Level's ID|Unique|PK| 
 |name|String(64)|Alphanumeric, spaces|Level's name|Not nullable|| 
+|type|String(8)|"number" or "time"|Score's type, "time" means value is in milliseconds|Not nullable, default="number"||
 |order|String(10)|"descending" or "ascending"|In which order scores are listed.|Not nullable, default="descending"|| 
 |game_id|Integer|Positive value|Game's ID|Not nullable|FK -> game.id|
 
@@ -157,7 +158,6 @@ A model for actual scores. Players can submit only one score per game level, so 
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive value|Score's ID|Unique|PK| 
 |value|Integer||Score's value|Not nullable|| 
-|type|String(8)|"number" or "time"|Score's type, "time" means value is in milliseconds|Not nullable, default="number"||
 |date|String(19)|Format: yyyy-mm-dd hh:mm:ss|Submit time of the score|Not nullable|| 
 |level_id|Integer|Positive value|Level's ID|Not nullable|FK -> Level.id|
 |player_id|Integer|Positive value|Player's ID|Not nullable|FK -> Player.id|
@@ -302,6 +302,6 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |:------: |:----------:|:----------------:|
 |Planning, writing, models|1|5h| 
 |Planning, writing, models, drawing|2|4h| 
-|||| 
-|||| 
+|Project layout, readme, setup|1|4h| 
+|Tests|2|3h| 
 |||| 
