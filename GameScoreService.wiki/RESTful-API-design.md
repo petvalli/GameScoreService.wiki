@@ -165,15 +165,17 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
+:pencil2:
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Game collection|Gets list of all games|||Posts a new game item|| 
+|Game item|Gets publisher and genre of a game, and list of levels|Updates game info||Posts a new level item|Deletes the game|  
+|Level item|Gets type and order of scores for a level, and list of scores|Updates level info||Posts a new score item|Deletes the level|  
+|Score item|Gets value, date, player unique name, and level name|Updates score info|||Deletes the score| 
+|Players collection|Gets list of all players|||Posts a new player item||  
+|Player item|Gets unique name|Updates player name, unique name, and password|||Deletes the player|  
+|Scores by player|Gets list of all scores by a player|||||  
 
 
 
