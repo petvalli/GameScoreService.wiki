@@ -113,16 +113,22 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2:
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Game collection|/api/games/|List of all games. New games can be added.|
+|Game item|/api/games/{game}/|A game item that is also a collection for levels. Games can be edited and deleted. New levels can be added.|
+|Level item|/api/games/{game}/{level}/|A level item that is also a collection for scores. Levels can be edited and deleted. New scores can be added.|
+|Score item|/api/games/{game}/{level}/{score}/|A score item that can be edited or deleted.|
+|Players collection|/api/players/|List of all players. New players can be added.|
+|Player item|/api/players/{player}/|A player item that can be edited or deleted.|
+|Scores by player|/api/players/{player}/scores/|A list of all scores by a player.|
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2:
 
+![State diagram](https://github.com/petvalli/GameScoreService/blob/9d6248c84379f7799db2addd60599b5002bf4eb9/uploads/gss_state_diagram.png)
 
 
 ## Uniform interface
