@@ -120,7 +120,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Game collection|/api/games/|List of all games. New games can be added.|
 |Game item|/api/games/{game}/|A game item that is also a collection for levels. Games can be edited and deleted. New levels can be added.|
 |Level item|/api/games/{game}/{level}/|A level item that is also a collection for scores. Levels can be edited and deleted. New scores can be added.|
-|Score item|/api/games/{game}/{level}/{score}/|A score item that can be edited or deleted.|
+|Score item|/api/games/{game}/{level}/{player}/|A score item that can be edited or deleted.|
 |Players collection|/api/players/|List of all players. New players can be added.|
 |Player item|/api/players/{player}/|A player item that can be edited or deleted.|
 |Scores by player|/api/players/{player}/scores/|A list of all scores by a player.|
@@ -307,7 +307,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Design, writing|1|2h| 
+|Design, drawing|2|3h| 
 |||| 
 |||| 
