@@ -94,7 +94,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 :pencil2:
 <bloquote>
 
-The GameScoreService (GSS) API can be used to store player scores from different games into an online collection. The API can be used in two ways: Games can support the API directly or users can submit their own scores manually with dedicated clients. Manual submitting is useful for games that don't have any kind of online highscore table in them, but you still would like to store and compare scores with others. This is especially useful, for example, with vintage games. A server can also be set up for gaming events to gather scores in competitions.
+The GameScoreService (GSS) API can be used to store player scores from different games into an online collection. The API can be used in two ways: Games can support the API directly or users can submit their own scores manually with dedicated clients. Manual submitting is useful for games that don't have any kind of online highscore table in them, but you still would like to store and compare scores with others. This is especially useful, for example, with retro or vintage games. A server can also be set up for gaming events to gather scores in competitions.
 
 Each Game contains one or more Levels and Scores are grouped under them. A Level is a section in a Game, that gets an individual Score. For example, in racing games you have tracks that have their individual times, in puzzle games you might have separate boards, in platformers stages or worlds, and so on. All these can be added as Levels in the API and the API should work for all needs.
 
