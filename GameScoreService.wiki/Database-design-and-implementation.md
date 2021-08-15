@@ -303,5 +303,5 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |Planning, writing, models|1|5h| 
 |Planning, writing, models, drawing|2|4h| 
 |Project layout, readme, setup|1|5h| 
-|Tests|1|3h| 
-|Tests|2|14h| 
+|Tests|2|3h| 
+|||| 
