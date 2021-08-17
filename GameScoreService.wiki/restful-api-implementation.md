@@ -74,9 +74,19 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+All designed resources are implemented.
 
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Game collection|X|||X|| 
+|Game item|X|X||X|X|  
+|Level item|X|X||X|X|  
+|Score item|X|X|||X| 
+|Players collection|X|||X||  
+|Player item|X|X|||X|  
+|Scores by player|X|||||  
 
 ## Resources implementation
 <details>
@@ -201,9 +211,9 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|API|1|20h| 
+|API|2|3h| 
+|Tests|1|10h| 
+|Tests|2|5h| 
 
 
