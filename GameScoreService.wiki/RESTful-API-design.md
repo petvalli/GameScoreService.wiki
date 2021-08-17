@@ -250,8 +250,9 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+:pencil2:
 
+[GameScoreService API (Apiary)](https://gamescoreservice.docs.apiary.io/)
 
 
 ## REST conformance
@@ -300,14 +301,21 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+All resources in the API are accessed with their own URI, and all actions the API offers can be made with these URIs.
+
+The API offers uniform interface where GET, POST, PUT, and DELETE methods behave consistently with all resources. I.e. POST is strictly used to create new instances and PUT is used to edit them.
+
+All resources are connected to each other with hypermedia links. You can find a path from a resource to any other resource by following the links in resource representations.
+
+The API is also stateless, no session related data is stored at the server and all needed data is sent with each request. For example, passwords are sent in the requests always when needed and there aren't login sessions that could expire.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Design, writing|1|2h| 
-|Design, drawing|2|3h| 
-|||| 
-|||| 
+|Design, writing|1|3h| 
+|Design, drawing, writing|2|4h| 
+|Apiary documenting|1|4h| 
+|Apiary documenting|2|8h| 
