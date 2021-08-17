@@ -114,9 +114,11 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
+The provided client program can browse all resources available in the API. It creates dynamically controls for each resource from hypermedia links received from resource representations. Users can create, edit, and delete players, games, levels, and scores on the API. Users identify themselves by entering their credentials into the *Settings* window, and this information is used automatically on the requests that need the password based identification, including new user creation. The *Settings* window can also be used to configure server's address and entry path of the API.
 
+![Use case diagram](https://github.com/petvalli/GameScoreService/blob/c6f9761c47f2fcc0ba30a84a63ecd6cedaf0458c/uploads/gss_usecase_diagram.png)
 
 ## Client design
 ### GUI layout
@@ -153,7 +155,14 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
+
+Items from collections can be accessed by clicking them from the items list in the GUI, and the *Parent* button leads back to the *collection* or *up* links. The *Home* button takes you to the API entry point. The *Settings* window can be opened from the drop-down menu. Add and Edit controls will open a similar window with fields got from schemas.
+
+![GUI layout](https://github.com/petvalli/GameScoreService/blob/c6f9761c47f2fcc0ba30a84a63ecd6cedaf0458c/uploads/gss_gui_design.png)
+
+
+
 
 ### Screen workflow
 
@@ -190,7 +199,11 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
+
+Browsing of resources will take place on the main screen of the client, and its content just changes depending of the resource you are browsing. A new screen (window) opens when you create or edit instances or alter the settings.
+
+![Screen workflow](https://github.com/petvalli/GameScoreService/blob/c6f9761c47f2fcc0ba30a84a63ecd6cedaf0458c/uploads/gss_screen_workflow.png)
 
 ## Client implementation
 
@@ -271,8 +284,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Writing|1|1h| 
+|Drawing|2|1h| 
+|Client design|1|3h| 
+|Client design|2|3h| 
+|Client coding|1|15h| 
+|Client coding|2|5h| 
