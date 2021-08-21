@@ -279,14 +279,30 @@ Browsing of resources will take place on the main screen of the client, and its 
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2:
+
+Screenshots of the client running on Windows:  
+![Client on Windows pic 1](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_windows1.png)
+![Client on Windows pic 4](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_windows4.png)
+![Client on Windows pic 5](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_windows5.png)
+![Client on Windows pic 2](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_windows2.png)
+
+Screenshots of the client running on Linux:  
+![Client on Linux pic 1](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_linux1.png)
+![Client on Linux pic 2](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_linux2.png)
+![Client on Linux pic 3](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_linux3.png)
+
+Screenshots of the client running on Android:  
+![Client on Android pic 1](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_android1.png)
+![Client on Android pic 2](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_android2.png)
+![Client on Android pic 3](https://github.com/petvalli/GameScoreService/blob/6e6653bcf866664951b35ac6470b8a8989da39e8/uploads/gss_submitter_android3.png)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Writing|1|1h| 
-|Drawing|2|1h| 
-|Client design|1|3h| 
-|Client design|2|3h| 
-|Client coding|1|15h| 
-|Client coding|2|5h| 
+|Writing|1|2h| 
+|Drawing|2|2h| 
+|Client design|1|4h| 
+|Client design, documenting|2|4h| 
+|Client coding, testing|1|22h| 
+|Client coding, testing|2|11h| 
