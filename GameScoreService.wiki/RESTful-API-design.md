@@ -315,7 +315,7 @@ The API is also stateless, no session related data is stored at the server and a
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Design, writing|1|3h| 
-|Design, drawing, writing|2|4h| 
-|Apiary documenting|1|4h| 
+|Design, writing|1|4h| 
+|Design, drawing, writing|2|5h| 
+|Apiary documenting|1|5h| 
 |Apiary documenting|2|8h| 
