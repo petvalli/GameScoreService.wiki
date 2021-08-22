@@ -84,7 +84,7 @@ There should also be an option to separate public games from games that use the 
 
 For public user submittable scores there could be an option to attach a proof of the score, like a photo or screenshot.
 
-Scores could also contain comments from the player.
+Scores could also contain comments from the player. Search and paging options would be useful too.
 
 
 ## Lessons learnt
